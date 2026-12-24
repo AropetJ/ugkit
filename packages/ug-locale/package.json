@@ -72,7 +72,7 @@
     "locale"
   ],
   "devDependencies": {
-    "typescript": "7.0"
+    "typescript": "7.1"
   },
   "ugkit": {
     "datasetVersion": "2026.1",
